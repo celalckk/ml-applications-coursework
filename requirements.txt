@@ -1,9 +1,9 @@
+fastapi
+uvicorn[standard]
+pandas
+scikit-learn
+numpy
+pytest
+httpx
 transformers
 torch
-tensorflow
-opencv-python
-scikit-learn
-pandas
-numpy
-soundfile
-librosa
